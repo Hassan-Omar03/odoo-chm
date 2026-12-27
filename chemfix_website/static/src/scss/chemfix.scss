@@ -606,5 +606,5 @@ html:not(.cf-scrolled) #wrapwrap:has(.cf-hero) .cf-header {
     color: #fff;
     transition: transform .3s;
     &:hover { color: #fff; transform: translateY(-4px) scale(1.1); }
-    .cf-icon { width: 2.25rem; height: 2.25rem; }
+    .cf-icon { width: 2.25rem; height: 2.25rem; fill: #fff; }
 }
