@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="product_adhesive_bonding" model="chemfix.product">
+        <field name="name">Adhesive Bonding</field>
+        <field name="description">High-strength bonding agents engineered for tile, stone and structural adhesion across demanding substrates.</field>
+        <field name="sequence">10</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_adhesive_bonding.jpg"/>
+    </record>
+    <record id="product_concrete_admixture" model="chemfix.product">
+        <field name="name">Concrete Admixture</field>
+        <field name="description">Performance-enhancing admixtures that improve workability, strength, durability and set-time control.</field>
+        <field name="sequence">20</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_concrete_admixture.jpg"/>
+    </record>
+    <record id="product_concrete_repair" model="chemfix.product">
+        <field name="name">Concrete Repair</field>
+        <field name="description">Polymer-modified repair mortars and resins for structural restoration, crack injection and surface rehabilitation.</field>
+        <field name="sequence">30</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_concrete_repair.jpg"/>
+    </record>
+    <record id="product_flooring_system" model="chemfix.product">
+        <field name="name">Flooring System</field>
+        <field name="description">Industrial epoxy and polyurethane flooring for warehouses, factories, garages and high-traffic facilities.</field>
+        <field name="sequence">40</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_flooring_system.jpg"/>
+    </record>
+    <record id="product_grout_anchor" model="chemfix.product">
+        <field name="name">Grout and Anchor</field>
+        <field name="description">Non-shrink cementitious and epoxy grouts for precision machine bases, anchor bolts and structural fixings.</field>
+        <field name="sequence">50</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_grout_anchor.jpg"/>
+    </record>
+    <record id="product_joint_sealants" model="chemfix.product">
+        <field name="name">Joint Sealants</field>
+        <field name="description">Polyurethane, silicone and hybrid sealants for expansion joints, façade systems and watertight detailing.</field>
+        <field name="sequence">60</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_joint_sealants.jpg"/>
+    </record>
+    <record id="product_protective_coating" model="chemfix.product">
+        <field name="name">Protective Coating &amp; Sealers</field>
+        <field name="description">Long-life coatings and penetrating sealers protecting concrete and steel from chemicals, abrasion and corrosion.</field>
+        <field name="sequence">70</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_protective_coating.jpg"/>
+    </record>
+    <record id="product_waterproofing" model="chemfix.product">
+        <field name="name">Waterproofing</field>
+        <field name="description">Liquid-applied membranes, crystalline systems and bituminous solutions for roofs, basements and wet areas.</field>
+        <field name="sequence">80</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_waterproofing.jpg"/>
+    </record>
+    <record id="product_others" model="chemfix.product">
+        <field name="name">Others</field>
+        <field name="description">Road marking paints, thermoplastic systems, glass beads and specialty road safety chemicals.</field>
+        <field name="sequence">90</field>
+        <field name="image_1920" type="base64" file="chemfix_website/static/src/img/product_others.jpg"/>
+    </record>
+</odoo>

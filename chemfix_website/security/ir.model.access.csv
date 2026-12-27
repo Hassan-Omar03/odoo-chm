@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_chemfix_product_public,chemfix.product public,model_chemfix_product,base.group_public,1,0,0,0
+access_chemfix_product_portal,chemfix.product portal,model_chemfix_product,base.group_portal,1,0,0,0
+access_chemfix_product_user,chemfix.product user,model_chemfix_product,base.group_user,1,0,0,0
+access_chemfix_product_editor,chemfix.product editor,model_chemfix_product,website.group_website_restricted_editor,1,1,1,1

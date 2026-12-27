@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="page_about" name="About">
+        <t t-call="website.layout">
+            <t t-set="additional_title">About Us</t>
+            <t t-set="meta_description">CHEMfix is a UK-owned construction chemical company operating in Pakistan and Nigeria.</t>
+            <div id="wrap" class="cf-page oe_structure">
+            <section class="cf-hero" style="background-image: url('/chemfix_website/static/src/img/hero_about.jpg');">
+                <div class="cf-container">
+                    <div class="cf-hero-content">
+                        <div class="cf-hero-eyebrow">About Us</div>
+                        <h1>Building Stronger Structures<br/>Through Innovation</h1>
+                        <p>A UK-owned construction chemical company combining engineering excellence with on-the-ground expertise across three continents.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-white">
+                <div class="cf-container cf-split-5-7">
+                    <div class="cf-heading">
+                        <div class="cf-eyebrow cf-reveal">Who We Are</div>
+                        <h2 class="cf-gradient-text cf-reveal">UK-owned, internationally engineered.</h2>
+                    </div>
+                    <div class="cf-prose">
+                        <p>CHEMfix Construction Chemicals is a UK-owned company operating in Pakistan and Nigeria with expertise in construction chemicals and industrial protection systems.</p>
+                        <p>The company provides comprehensive solutions for residential, commercial, industrial and infrastructure projects.</p>
+                        <p>CHEMfix products are designed to improve structural durability, waterproofing performance, industrial flooring quality and long-term protection.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-grey">
+                <div class="cf-container cf-grid cf-grid-2">
+                    <div class="cf-card cf-statement cf-reveal">
+                        <div class="cf-badge"><t t-call="chemfix_website.icon_target"/></div>
+                        <h3 class="cf-gradient-text">Our Mission</h3>
+                        <p>Our mission is to deliver reliable and innovative construction chemical technologies that improve safety, durability and construction performance.</p>
+                    </div>
+                    <div class="cf-card cf-statement cf-reveal">
+                        <div class="cf-badge"><t t-call="chemfix_website.icon_eye"/></div>
+                        <h3 class="cf-gradient-text">Our Vision</h3>
+                        <p>To become a trusted international leader in advanced construction chemical solutions and infrastructure protection technologies.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-white">
+                <div class="cf-container">
+                    <div class="cf-heading cf-heading-center">
+                        <div class="cf-eyebrow cf-reveal">Our Reach</div>
+                        <h2 class="cf-gradient-text cf-reveal">Three continents. One standard of excellence.</h2>
+                        <p class="cf-reveal">From London to Karachi to Lagos, CHEMfix delivers consistent product quality and engineering support.</p>
+                    </div>
+                    <div class="cf-grid cf-grid-3 cf-mt">
+                        <div class="cf-card cf-reach cf-reveal">
+                            <t t-call="chemfix_website.icon_earth"/>
+                            <div class="cf-label">Headquarters &amp; Strategy</div>
+                            <h3>London</h3>
+                            <p>United Kingdom</p>
+                        </div>
+                        <div class="cf-card cf-reach cf-reveal">
+                            <t t-call="chemfix_website.icon_earth"/>
+                            <div class="cf-label">Manufacturing &amp; Operations</div>
+                            <h3>Karachi</h3>
+                            <p>Pakistan</p>
+                        </div>
+                        <div class="cf-card cf-reach cf-reveal">
+                            <t t-call="chemfix_website.icon_earth"/>
+                            <div class="cf-label">Africa Distribution</div>
+                            <h3>Lagos</h3>
+                            <p>Nigeria</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-grey">
+                <div class="cf-container">
+                    <div class="cf-banner">
+                        <div>
+                            <t t-call="chemfix_website.icon_award"/>
+                            <h2>Two decades of engineered protection.</h2>
+                        </div>
+                        <p>Since 2005, CHEMfix has supported residential, commercial, industrial and infrastructure projects with chemicals built to perform — combining laboratory rigor with practical field knowledge.</p>
+                    </div>
+                </div>
+            </section>
+            </div>
+        </t>
+    </template>
+
+    <record id="page_about_record" model="website.page">
+        <field name="url">/about</field>
+        <field name="view_id" ref="page_about"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+    </record>
+</odoo>

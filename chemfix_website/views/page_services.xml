@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="page_services" name="Services">
+        <t t-call="website.layout">
+            <t t-set="additional_title">Technical Services</t>
+            <t t-set="meta_description">Consultation, waterproofing, concrete repair, flooring support and on-site technical assistance from CHEMfix engineers.</t>
+            <div id="wrap" class="cf-page oe_structure">
+            <section class="cf-hero" style="background-image: url('/chemfix_website/static/src/img/hero_services.jpg');">
+                <div class="cf-container">
+                    <div class="cf-hero-content">
+                        <div class="cf-hero-eyebrow">What We Do</div>
+                        <h1>Professional<br/>Technical Services</h1>
+                        <p>From specification to site supervision — CHEMfix engineers stand alongside contractors and consultants on every project.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-section-lg cf-grey cf-glows">
+                <div class="cf-container">
+                    <div class="cf-heading cf-heading-center">
+                        <div class="cf-eyebrow cf-reveal">Capabilities</div>
+                        <h2 class="cf-gradient-text cf-reveal">Comprehensive technical support</h2>
+                        <p class="cf-reveal">A full-service partner across the construction chemical lifecycle.</p>
+                    </div>
+                    <div class="cf-services cf-mt">
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_headphones"/></div>
+                            <div>
+                                <h3>Construction Chemical Consultation</h3>
+                                <p>Specification support, product selection and value engineering tailored to project requirements.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_droplets"/></div>
+                            <div>
+                                <h3>Waterproofing Solutions</h3>
+                                <p>Comprehensive waterproofing design and material recommendations for every building envelope.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_hammer"/></div>
+                            <div>
+                                <h3>Concrete Repair Systems</h3>
+                                <p>Diagnostic-driven repair strategies extending the service life of concrete structures.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_layers_3"/></div>
+                            <div>
+                                <h3>Industrial Flooring Support</h3>
+                                <p>Substrate evaluation, system design and installation guidance for high-performance floors.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_shield_check"/></div>
+                            <div>
+                                <h3>Protective Coating Applications</h3>
+                                <p>Surface preparation specs, coating selection and field support for long-term protection.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_construction"/></div>
+                            <div>
+                                <h3>Road Marking Solutions</h3>
+                                <p>Durable road marking systems and reflective materials engineered for road safety.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_map_pin"/></div>
+                            <div>
+                                <h3>Technical Site Assistance</h3>
+                                <p>On-site engineering supervision, mock-ups and quality assurance during application.</p>
+                            </div>
+                        </div>
+                        <div class="cf-service cf-reveal">
+                            <div class="cf-service-icon"><t t-call="chemfix_website.icon_life_buoy"/></div>
+                            <div>
+                                <h3>Product Support Services</h3>
+                                <p>Training, technical data sheets and after-sales support for contractors and consultants.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-section-lg cf-white">
+                <div class="cf-container">
+                    <div class="cf-heading cf-heading-center">
+                        <div class="cf-eyebrow cf-reveal">Process</div>
+                        <h2 class="cf-gradient-text cf-reveal">A six-step delivery workflow</h2>
+                        <p class="cf-reveal">Every CHEMfix engagement follows a structured path — designed for transparency, accountability and engineering rigor.</p>
+                    </div>
+                    <div class="cf-timeline cf-mt">
+                        <div class="cf-step cf-reveal">
+                            <span class="cf-step-marker">01</span>
+                            <div class="cf-step-card">
+                                <h3>Consultation</h3>
+                                <p>Understanding project goals, environment and performance requirements.</p>
+                            </div>
+                        </div>
+                        <div class="cf-step cf-reveal">
+                            <span class="cf-step-marker">02</span>
+                            <div class="cf-step-card">
+                                <h3>Site Inspection</h3>
+                                <p>Detailed substrate assessment and site condition analysis.</p>
+                            </div>
+                        </div>
+                        <div class="cf-step cf-reveal">
+                            <span class="cf-step-marker">03</span>
+                            <div class="cf-step-card">
+                                <h3>Product Selection</h3>
+                                <p>Engineering the optimal chemical system for the application.</p>
+                            </div>
+                        </div>
+                        <div class="cf-step cf-reveal">
+                            <span class="cf-step-marker">04</span>
+                            <div class="cf-step-card">
+                                <h3>Application Support</h3>
+                                <p>On-site technical guidance during installation and curing.</p>
+                            </div>
+                        </div>
+                        <div class="cf-step cf-reveal">
+                            <span class="cf-step-marker">05</span>
+                            <div class="cf-step-card">
+                                <h3>Quality Inspection</h3>
+                                <p>Testing, verification and performance validation.</p>
+                            </div>
+                        </div>
+                        <div class="cf-step cf-reveal">
+                            <span class="cf-step-marker">06</span>
+                            <div class="cf-step-card">
+                                <h3>Final Delivery</h3>
+                                <p>Documentation, warranties and long-term maintenance recommendations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </div>
+        </t>
+    </template>
+
+    <record id="page_services_record" model="website.page">
+        <field name="url">/services</field>
+        <field name="view_id" ref="page_services"/>
+        <field name="is_published" eval="True"/>
+        <field name="website_indexed" eval="True"/>
+    </record>
+</odoo>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="page_contact" name="CHEMfix Contact">
+        <t t-call="website.layout">
+            <t t-set="additional_title">Contact Us</t>
+            <t t-set="meta_description">Contact CHEMfix Construction Chemicals about products, specifications and on-site support.</t>
+            <div id="wrap" class="cf-page oe_structure oe_empty">
+            <section class="cf-hero" style="background-image: url('/chemfix_website/static/src/img/hero_contact.jpg');">
+                <div class="cf-container">
+                    <div class="cf-hero-content">
+                        <div class="cf-hero-eyebrow">Get in Touch</div>
+                        <h1>Contact CHEMfix<br/>Construction Chemicals</h1>
+                        <p>Speak with our technical team about products, specifications and on-site support across the UK, Pakistan and Nigeria.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-grey">
+                <div class="cf-container cf-split-5-7 cf-contact">
+                    <div class="cf-contact-details">
+                        <div class="cf-card cf-contact-card">
+                            <h3><t t-call="chemfix_website.icon_mail"/> Email &amp; Web</h3>
+                            <ul>
+                                <li><a href="mailto:info@chemfix.org">info@chemfix.org</a></li>
+                                <li><a href="mailto:chemfix@outlook.com">chemfix@outlook.com</a></li>
+                                <li class="cf-divided"><t t-call="chemfix_website.icon_globe"/> <a href="https://www.chemfix.org">www.chemfix.org</a></li>
+                            </ul>
+                        </div>
+                        <div class="cf-card cf-office cf-reveal">
+                            <div class="cf-badge cf-badge-sm"><t t-call="chemfix_website.icon_map_pin"/></div>
+                            <div>
+                                <div class="cf-label">Pakistan</div>
+                                <p>Karachi Shah-re-Faisal</p>
+                            </div>
+                        </div>
+                        <div class="cf-card cf-office cf-reveal">
+                            <div class="cf-badge cf-badge-sm"><t t-call="chemfix_website.icon_map_pin"/></div>
+                            <div>
+                                <div class="cf-label">UK Office</div>
+                                <p>82 Great Eastern Street,<br/>London EC2A 3JF, UK</p>
+                            </div>
+                        </div>
+                        <div class="cf-card cf-office cf-reveal">
+                            <div class="cf-badge cf-badge-sm"><t t-call="chemfix_website.icon_map_pin"/></div>
+                            <div>
+                                <div class="cf-label">Nigeria Office</div>
+                                <p>3 Adegbola Street,<br/>Ikeja Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="message-form" class="cf-card cf-form" action="/contact/submit" method="post">
+                        <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                        <div class="cf-trap" aria-hidden="true"><input type="text" name="company_fax" tabindex="-1" autocomplete="off"/></div>
+                        <h2 class="cf-gradient-text">Send us a message</h2>
+                        <p class="cf-form-intro">We'll respond within one business day.</p>
+                        <div t-if="sent" class="cf-notice cf-notice-success" role="status"><t t-call="chemfix_website.icon_circle_check"/> Message sent successfully! We will get back to you shortly.</div>
+                        <div t-if="error" class="cf-notice cf-notice-error" role="alert" t-out="error"/>
+                        <div class="cf-fields">
+                            <div class="cf-field">
+                                <input id="cf_name" name="name" type="text" placeholder=" " maxlength="200" required="required" t-att-value="values.get('name')"/>
+                                <label for="cf_name">Name *</label>
+                            </div>
+                            <div class="cf-field">
+                                <input id="cf_email" name="email" type="email" placeholder=" " maxlength="200" required="required" t-att-value="values.get('email')"/>
+                                <label for="cf_email">Email *</label>
+                            </div>
+                            <div class="cf-field">
+                                <input id="cf_website" name="website" type="url" placeholder=" " maxlength="300" t-att-value="values.get('website')"/>
+                                <label for="cf_website">Website</label>
+                            </div>
+                            <div class="cf-field">
+                                <textarea id="cf_message" name="message" rows="5" placeholder=" " maxlength="10000" required="required" t-out="values.get('message', '')"/>
+                                <label for="cf_message">Message *</label>
+                            </div>
+                        </div>
+                        <div class="cf-form-footer">
+                            <small>By submitting you agree to be contacted by CHEMfix.</small>
+                            <button type="submit" class="cf-button">Send Message <t t-call="chemfix_website.icon_send"/></button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+            </div>
+        </t>
+    </template>
+</odoo>

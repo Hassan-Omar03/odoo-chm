@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- High priority: applied after Odoo's own header/footer variants. -->
+    <template id="layout" inherit_id="website.layout" name="CHEMfix Header and Footer" priority="200">
+        <xpath expr="//header" position="replace">
+            <header t-if="not no_header" id="top" data-anchor="true" data-name="Header" class="cf-header o_no_autohide_menu">
+                <t t-set="cf_path" t-value="'/' if request.httprequest.path in ('/', '/products') else request.httprequest.path"/>
+                <div class="cf-container">
+                    <div class="cf-nav">
+                        <a href="/" class="cf-logo"><img t-att-src="website.image_url(website, 'logo')" t-att-alt="website.name"/></a>
+                        <button type="button" class="cf-menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="cf_menu">
+                            <span class="cf-when-closed"><t t-call="chemfix_website.icon_menu"/></span>
+                            <span class="cf-when-open"><t t-call="chemfix_website.icon_x"/></span>
+                        </button>
+                        <nav id="cf_menu" class="top_menu" aria-label="Main">
+                            <t t-foreach="website.menu_id.child_id" t-as="menu">
+                                <a t-if="menu.is_visible" t-att-href="menu._clean_url()" t-att-target="'_blank' if menu.new_window else None"
+                                   t-attf-class="cf-nav-link #{'active' if menu.url == cf_path else ''}" t-out="menu.name"/>
+                            </t>
+                            <a href="/contact" class="cf-button cf-button-nav">Get a Quote</a>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+        </xpath>
+        <xpath expr="//footer" position="replace">
+            <footer t-if="not no_footer" id="bottom" data-anchor="true" data-name="Footer" class="cf-footer o_footer">
+                <div id="footer" class="cf-container">
+                    <div class="cf-footer-grid">
+                        <div>
+                            <img class="cf-footer-logo" t-att-src="website.image_url(website, 'logo')" t-att-alt="website.name"/>
+                            <p>High-performance construction chemicals, waterproofing, industrial flooring and road safety solutions — engineered since 2005.</p>
+                            <div class="cf-bar"/>
+                        </div>
+                        <div>
+                            <h4>Navigate</h4>
+                            <ul>
+                                <li><a href="/">Products</a></li>
+                                <li><a href="/about">About</a></li>
+                                <li><a href="/services">Services</a></li>
+                                <li><a href="/contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Office</h4>
+                            <ul>
+                                <li class="cf-with-icon"><t t-call="chemfix_website.icon_map_pin"/><span><strong>Pakistan</strong><br/>Shah-e-Faisal Colony, Karachi.</span></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4>Contact &amp; Social</h4>
+                            <ul>
+                                <li class="cf-with-icon"><t t-call="chemfix_website.icon_mail"/><a href="mailto:info@chemfix.org">info@chemfix.org</a></li>
+                                <li class="cf-with-icon"><t t-call="chemfix_website.icon_mail"/><a href="mailto:chemfix@outlook.com">chemfix@outlook.com</a></li>
+                                <li class="cf-with-icon"><t t-call="chemfix_website.icon_globe"/><a href="https://www.chemfix.org">www.chemfix.org</a></li>
+                                <li class="cf-with-icon cf-divided"><t t-call="chemfix_website.icon_instagram"/><a href="https://www.instagram.com/chemfixconstruction?igsh=MXg0YXozaDhnY3M4eQ==" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                                <li class="cf-with-icon cf-whatsapp"><t t-call="chemfix_website.icon_whatsapp"/><a href="https://whatsapp.com/channel/0029VbArZ1l9Gv7Pz6PiOr1V" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="cf-footer-bottom">
+                        <p>© <t t-out="datetime.date.today().year"/> CHEMfix Construction Chemicals. All rights reserved.</p>
+                        <p>Pakistan, Karachi Shah-re-Faisal</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/923332210554" target="_blank" rel="noopener noreferrer" class="cf-whatsapp-float" aria-label="Chat with us on WhatsApp"><t t-call="chemfix_website.icon_whatsapp_bubble"/></a>
+            </footer>
+        </xpath>
+    </template>
+</odoo>

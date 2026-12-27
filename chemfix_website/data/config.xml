@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="contact_recipients" model="ir.config_parameter">
+        <field name="key">chemfix_website.contact_recipients</field>
+        <field name="value">info@chemfix.org,chemfix@outlook.com</field>
+    </record>
+</odoo>

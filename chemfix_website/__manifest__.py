@@ -1,0 +1,31 @@
+{
+    "name": "CHEMfix Website",
+    "summary": "CHEMfix Construction Chemicals website: products, about, services and contact",
+    "version": "18.0.1.0.0",
+    "category": "Website/Website",
+    "author": "CHEMfix",
+    "license": "LGPL-3",
+    "depends": ["website", "crm"],
+    "data": [
+        "security/ir.model.access.csv",
+        "data/config.xml",
+        "data/products.xml",
+        "views/product_views.xml",
+        "views/icons.xml",
+        "views/layout.xml",
+        "views/page_products.xml",
+        "views/page_about.xml",
+        "views/page_services.xml",
+        "views/page_contact.xml",
+    ],
+    "assets": {
+        "web.assets_frontend": [
+            "chemfix_website/static/src/scss/chemfix.scss",
+            "chemfix_website/static/src/js/chemfix.js",
+        ],
+    },
+    "post_init_hook": "post_init_hook",
+    "uninstall_hook": "uninstall_hook",
+    "application": True,
+    "installable": True,
+}

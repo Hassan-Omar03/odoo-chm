@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="page_products" name="CHEMfix Products">
+        <t t-call="website.layout">
+            <t t-set="additional_title">Construction Chemical Products</t>
+            <t t-set="meta_description">High performance construction chemicals: waterproofing, flooring, concrete repair, sealants, coatings and more.</t>
+            <div id="wrap" class="cf-page oe_structure oe_empty">
+            <section class="cf-hero" style="background-image: url('/chemfix_website/static/src/img/hero_products.jpg');">
+                <div class="cf-container">
+                    <div class="cf-hero-content">
+                        <div class="cf-hero-eyebrow">Product Range</div>
+                        <h1>High Performance<br/>Construction Products</h1>
+                        <p>Explore CHEMfix's comprehensive line of construction chemicals — engineered for durability, safety and long-term protection.</p>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-white">
+                <div class="cf-container">
+                    <div class="cf-heading">
+                        <div class="cf-eyebrow cf-reveal">Categories</div>
+                        <h2 class="cf-gradient-text cf-reveal">Engineered systems for every application</h2>
+                        <p class="cf-reveal">Each product family is formulated for specific performance demands — from heavy industrial floors to high-rise waterproofing envelopes.</p>
+                    </div>
+                    <div class="cf-grid cf-grid-3 cf-mt">
+                        <article t-foreach="products" t-as="product" class="cf-card cf-product cf-reveal">
+                            <div class="cf-product-image">
+                                <img t-if="product.image_1920" t-att-src="website.image_url(product, 'image_1024')" t-att-alt="product.name" t-att-loading="'eager' if product_index &lt; 4 else 'lazy'"/>
+                                <span class="cf-product-number" t-out="'%02d' % (product_index + 1)"/>
+                            </div>
+                            <div class="cf-product-body">
+                                <h3 t-field="product.name"/>
+                                <p t-field="product.description"/>
+                                <a href="/contact" class="cf-link">Request Datasheet <t t-call="chemfix_website.icon_arrow_right"/></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="cf-section cf-grey">
+                <div class="cf-container">
+                    <div class="cf-heading cf-heading-center">
+                        <div class="cf-eyebrow cf-reveal">Gallery</div>
+                        <h2 class="cf-gradient-text cf-reveal">Inside CHEMfix</h2>
+                        <p class="cf-reveal">Manufacturing, formulation and field application — a glimpse into the work behind every CHEMfix system.</p>
+                    </div>
+                    <div class="cf-gallery cf-mt">
+                        <figure class="cf-reveal cf-tall">
+                            <img src="/chemfix_website/static/src/img/gallery_drum.jpg" alt="Industrial chemical drum" loading="lazy"/>
+                            <figcaption>Industrial chemical drum</figcaption>
+                        </figure>
+                        <figure class="cf-reveal">
+                            <img src="/chemfix_website/static/src/img/gallery_plant.jpg" alt="Manufacturing plant" loading="lazy"/>
+                            <figcaption>Manufacturing plant</figcaption>
+                        </figure>
+                        <figure class="cf-reveal">
+                            <img src="/chemfix_website/static/src/img/gallery_coating.jpg" alt="Industrial coatings" loading="lazy"/>
+                            <figcaption>Industrial coatings</figcaption>
+                        </figure>
+                        <figure class="cf-reveal cf-tall">
+                            <img src="/chemfix_website/static/src/img/gallery_application.jpg" alt="Construction application" loading="lazy"/>
+                            <figcaption>Construction application</figcaption>
+                        </figure>
+                        <figure class="cf-reveal cf-tall-md">
+                            <img src="/chemfix_website/static/src/img/gallery_waterproofing.jpg" alt="Waterproofing systems" loading="lazy"/>
+                            <figcaption>Waterproofing systems</figcaption>
+                        </figure>
+                        <figure class="cf-reveal">
+                            <img src="/chemfix_website/static/src/img/gallery_flooring.jpg" alt="Industrial flooring" loading="lazy"/>
+                            <figcaption>Industrial flooring</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+            </div>
+        </t>
+    </template>
+</odoo>
